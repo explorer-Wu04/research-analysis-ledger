@@ -1,0 +1,18 @@
+{
+  "case_id":"demo",
+  "question":"Compare the two independent batches in mg; check the reading-temperature association.",
+  "file":"measurements.csv",
+  "rename":{"reading":"mass"},
+  "numeric":["mass","temp"],
+  "group":"batch",
+  "key":["id"],
+  "missing":["","NA"],
+  "scale":{"mass":1000},
+  "units":{"mass":"mg","temp":"deg C"},
+  "required":["batch","mass"],
+  "dedup":true,
+  "pairs":[["mass","temp"]],
+  "test":"welch",
+  "plots":["mass",["temp","mass"]],
+  "rationale":"Synthetic example. Each id identifies one sample. The identical repeated record is a copy. Input mass in g. Null batch/mass are ineligible. Welch illustrates an independent mean comparison, normality uncertain at n=3."
+}

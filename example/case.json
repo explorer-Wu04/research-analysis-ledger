@@ -1,0 +1,1 @@
+{"case_id":"demo","output_contract":{"required_fields":["case_id","status","mean_mg","sources","uncertainty","change_records"]}}
